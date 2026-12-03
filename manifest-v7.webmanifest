@@ -1,0 +1,24 @@
+{
+  "id": "/nmnl/",
+  "name": "no meets, no life",
+  "short_name": "no meets, no life",
+  "start_url": "/nmnl/",
+  "scope": "/nmnl/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "https://chinjouojisan.github.io/nmnl/assets/icon-192-v7.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://chinjouojisan.github.io/nmnl/assets/icon-512-v7.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
